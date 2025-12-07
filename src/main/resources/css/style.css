@@ -1,0 +1,174 @@
+/* Основные цвета и шрифты */
+.root-pane {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-size: 16;
+    -fx-base: #f5f5f5;
+}
+
+/* Панели */
+.header-section {
+    -fx-background-color: #2c3e50;
+    -fx-border-color: #34495e;
+    -fx-border-width: 0 0 2 0;
+}
+
+.sidebar-section {
+    -fx-background-color: #ecf0f1;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 0 2 0 0;
+}
+
+/* Заголовки и метки */
+.title-label {
+    -fx-font-size: 24;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.section-title {
+    -fx-font-size: 18;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.label-default {
+    -fx-font-size: 14;
+    -fx-text-fill: #2c3e50;
+}
+
+.status-label {
+    -fx-font-size: 14;
+    -fx-text-fill: #7f8c8d;
+    -fx-font-weight: bold;
+}
+
+.sum-label {
+    -fx-text-fill: #27ae60;
+    -fx-font-weight: bold;
+}
+
+/* Кнопки (общий стиль) */
+.button {
+    -fx-padding: 12 26 12 26;
+    -fx-border-radius: 5;
+    -fx-font-weight: bold;
+    -fx-font-size: 14;
+    -fx-cursor: hand;
+}
+
+/* Крупные боковые кнопки слева */
+.side-button {
+    -fx-padding: 18 40 18 40;   /* выше и шире */
+    -fx-font-size: 18;          /* крупнее текст */
+}
+
+/* Старт / стоп */
+.button-start {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+}
+
+.button-start:hover {
+    -fx-background-color: #229954;
+}
+
+.button-start:pressed {
+    -fx-background-color: #1e8449;
+}
+
+.button-finish {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+}
+
+.button-finish:hover {
+    -fx-background-color: #c0392b;
+}
+
+.button-finish:pressed {
+    -fx-background-color: #a93226;
+}
+
+/* Поля ввода */
+.text-field-custom {
+    -fx-padding: 10;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1;
+    -fx-border-radius: 3;
+    -fx-font-size: 14;
+}
+
+.text-field-custom:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2;
+}
+
+/* ComboBox */
+.combo-box-custom {
+    -fx-padding: 10;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1;
+    -fx-border-radius: 3;
+    -fx-font-size: 14;
+}
+
+.combo-box-custom:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2;
+}
+
+/* ListView */
+.list-view-custom {
+    -fx-font-family: "Courier New", monospace;
+    -fx-font-size: 13;
+    -fx-padding: 6;
+}
+
+.list-view-custom .list-cell {
+    -fx-padding: 8;
+    -fx-border-color: #ecf0f1;
+    -fx-border-width: 0 0 1 0;
+}
+
+.list-view-custom .list-cell:filled:selected {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+}
+
+/* TextArea */
+.text-area-custom {
+    -fx-control-inner-background: #ffffff;
+    -fx-padding: 10;
+    -fx-font-family: "Courier New", monospace;
+    -fx-font-size: 14;
+    -fx-text-fill: #2c3e50;
+}
+
+/* TabPane */
+.tab-pane {
+    -fx-open-tab-animation: NONE;
+    -fx-close-tab-animation: NONE;
+}
+
+.tab-pane .tab-header-background {
+    -fx-background-color: #ecf0f1;
+}
+
+.tab {
+    -fx-padding: 10 20 10 20;
+    -fx-font-weight: bold;
+}
+
+.tab:selected {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+}
+
+/* Разделители */
+.separator {
+    -fx-padding: 10 0 10 0;
+}
+
+.separator .line {
+    -fx-border-color: #bdc3c7;
+}
