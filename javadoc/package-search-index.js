@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"org.example.anticafe"},{"l":"org.example.anticafe.controller"},{"l":"org.example.anticafe.model"},{"l":"org.example.anticafe.service"}];updateSearchResults();

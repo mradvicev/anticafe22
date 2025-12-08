@@ -1,0 +1,58 @@
+plugins {
+  id 'java'
+  id 'application'
+  id 'org.openjfx.javafxplugin' version '0.1.0'
+}
+
+group = 'org.example'
+version = '1.0-SNAPSHOT'
+
+java {
+  sourceCompatibility = JavaVersion.VERSION_21
+  targetCompatibility = JavaVersion.VERSION_21
+}
+
+repositories {
+  mavenCentral()
+}
+
+javafx {
+  version = "21.0.2"
+  modules = [ 'javafx.controls', 'javafx.fxml' ]
+}
+
+dependencies {
+
+  implementation "org.apache.logging.log4j:log4j-api:2.22.1"
+  implementation "org.apache.logging.log4j:log4j-core:2.22.1"
+  implementation "org.apache.logging.log4j:log4j-jul:2.22.1"
+  implementation 'de.jensd:fontawesomefx-fontawesome:4.7.0-9.1.2'
+
+// JUnit 5
+  testImplementation "org.junit.jupiter:junit-jupiter-api:5.10.2"
+  testRuntimeOnly "org.junit.jupiter:junit-jupiter-engine:5.10.2"
+}
+
+
+application {
+  mainClass = 'org.example.anticafe.Launcher'
+}
+
+test {
+  useJUnitPlatform()
+}
+
+jar {
+  manifest {
+    attributes(
+            'Main-Class': 'org.example.anticafe.Launcher'
+    )
+  }
+  // если при сборке попадаются одинаковые файлы из разных jar, gradle будет их игнорировать, а не падать с ошибкой
+  duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+  from {
+    // если это папка (classes), добавляем как есть
+    // если это jar, распаковываем (zipTree) и тоже добавляем внутрь
+    configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) }
+  }
+}
