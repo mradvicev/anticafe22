@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"org.example.anticafe","l":"AntiCafeApp"},{"p":"org.example.anticafe.service","l":"AntiCafeService"},{"p":"org.example.anticafe","l":"Launcher"},{"p":"org.example.anticafe.controller","l":"MainController"},{"p":"org.example.anticafe.model","l":"TableSession"}];updateSearchResults();
