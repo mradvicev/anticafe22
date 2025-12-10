@@ -39,8 +39,9 @@ public class TableSession {
     }
 
     /**
-     * Запуск сессии за столиком.
-     * @param start время начала сессии
+     * Начинает сессию за столиком.
+     * @param start время начала
+     * @param pricePerMinute текущая цена за минуту
      */
     public void start(LocalDateTime start, long pricePerMinute) {
         this.startTime = start;

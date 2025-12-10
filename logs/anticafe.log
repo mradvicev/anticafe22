@@ -2225,3 +2225,313 @@ java.lang.IllegalStateException: Столик 1 уже свободен
 2025-12-08 23:54:21 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
 2025-12-08 23:54:21 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
 2025-12-08 23:54:21 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 10 за минуту
+2025-12-09 00:35:58 [JavaFX Application Thread] INFO  org.example.anticafe.AntiCafeApp - Запуск приложения AntiCafe
+2025-12-09 00:35:58 [JavaFX Application Thread] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-09 00:35:58 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Инициализация MainController
+2025-12-09 00:35:58 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Поток обновления статистики запущен
+2025-12-09 00:35:59 [JavaFX Application Thread] INFO  org.example.anticafe.AntiCafeApp - Приложение успешно запущено
+2025-12-09 00:36:03 [JavaFX Application Thread] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-09 00:36:07 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Цена успешно установлена: 5
+2025-12-09 00:36:10 [JavaFX Application Thread] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 3
+2025-12-09 00:36:10 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Сессия начата за столиком 3
+2025-12-09 00:36:19 [JavaFX Application Thread] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 10000 за минуту
+2025-12-09 00:36:21 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Цена успешно установлена: 10000
+2025-12-09 00:36:23 [JavaFX Application Thread] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 5
+2025-12-09 00:36:23 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Сессия начата за столиком 5
+2025-12-09 00:36:27 [JavaFX Application Thread] INFO  org.example.anticafe.service.AntiCafeService - Столик 5 освобожден. Заработано: 10000
+2025-12-09 00:36:27 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Архивная статистика обновлена
+2025-12-09 00:36:27 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Сессия завершена за столиком 5
+2025-12-09 00:36:34 [JavaFX Application Thread] INFO  org.example.anticafe.service.AntiCafeService - Столик 3 освобожден. Заработано: 5
+2025-12-09 00:36:34 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Архивная статистика обновлена
+2025-12-09 00:36:34 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Сессия завершена за столиком 3
+2025-12-09 00:37:35 [JavaFX Application Thread] INFO  org.example.anticafe.AntiCafeApp - Запуск приложения AntiCafe
+2025-12-09 00:37:35 [JavaFX Application Thread] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-09 00:37:35 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Инициализация MainController
+2025-12-09 00:37:35 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Поток обновления статистики запущен
+2025-12-09 00:37:36 [JavaFX Application Thread] INFO  org.example.anticafe.AntiCafeApp - Приложение успешно запущено
+2025-12-09 00:37:43 [JavaFX Application Thread] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-09 00:37:45 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Цена успешно установлена: 5
+2025-12-09 00:37:47 [JavaFX Application Thread] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-09 00:37:47 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Сессия начата за столиком 1
+2025-12-09 00:38:06 [JavaFX Application Thread] INFO  org.example.anticafe.AntiCafeApp - Запуск приложения AntiCafe
+2025-12-09 00:38:06 [JavaFX Application Thread] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-09 00:38:06 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Инициализация MainController
+2025-12-09 00:38:06 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Поток обновления статистики запущен
+2025-12-09 00:38:07 [JavaFX Application Thread] INFO  org.example.anticafe.AntiCafeApp - Приложение успешно запущено
+2025-12-09 00:38:11 [JavaFX Application Thread] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-09 00:38:13 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Цена успешно установлена: 5
+2025-12-09 00:38:14 [JavaFX Application Thread] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-09 00:38:14 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Сессия начата за столиком 1
+2025-12-09 00:38:24 [JavaFX Application Thread] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 100000 за минуту
+2025-12-09 00:38:26 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Цена успешно установлена: 100000
+2025-12-09 00:38:27 [JavaFX Application Thread] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 6
+2025-12-09 00:38:27 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Сессия начата за столиком 6
+2025-12-09 00:38:32 [JavaFX Application Thread] INFO  org.example.anticafe.service.AntiCafeService - Столик 6 освобожден. Заработано: 100000
+2025-12-09 00:38:32 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Архивная статистика обновлена
+2025-12-09 00:38:32 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Сессия завершена за столиком 6
+2025-12-09 00:38:37 [JavaFX Application Thread] INFO  org.example.anticafe.service.AntiCafeService - Столик 1 освобожден. Заработано: 5
+2025-12-09 00:38:37 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Архивная статистика обновлена
+2025-12-09 00:38:37 [JavaFX Application Thread] INFO  org.example.anticafe.controller.MainController - Сессия завершена за столиком 1
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 3
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Столик 3 освобожден. Заработано: 5
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 3
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Столик 3 освобожден. Заработано: 5
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 5
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Столик 5 освобожден. Заработано: 5
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 14:54:11 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 2
+2025-12-10 14:54:12 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 14:54:12 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 14:54:12 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 14:54:12 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 14:54:12 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 14:54:12 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 14:54:12 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 14:54:12 [main] INFO  org.example.anticafe.service.AntiCafeService - Столик 1 освобожден. Заработано: 5
+2025-12-10 14:54:12 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 14:54:12 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 14:54:12 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 14:54:12 [main] INFO  org.example.anticafe.service.AntiCafeService - Столик 1 освобожден. Заработано: 5
+2025-12-10 14:54:12 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 14:54:12 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 14:54:12 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 10 за минуту
+2025-12-10 19:14:25 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:14:25 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:14:25 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 19:14:38 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:14:38 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:14:38 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 3
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Столик 3 освобожден. Заработано: 5
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 3
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Столик 3 освобожден. Заработано: 5
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 5
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Столик 5 освобожден. Заработано: 5
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 2
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:17:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 19:17:01 [main] INFO  org.example.anticafe.service.AntiCafeService - Столик 1 освобожден. Заработано: 5
+2025-12-10 19:17:01 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:17:01 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:17:01 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 19:17:01 [main] INFO  org.example.anticafe.service.AntiCafeService - Столик 1 освобожден. Заработано: 5
+2025-12-10 19:17:01 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:17:01 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:17:01 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 10 за минуту
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 3
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Столик 3 освобожден. Заработано: 5
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 3
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Столик 3 освобожден. Заработано: 5
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 5
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Столик 5 освобожден. Заработано: 5
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 2
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Столик 1 освобожден. Заработано: 5
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Столик 1 освобожден. Заработано: 5
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 19:29:06 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 10 за минуту
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 3
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 3 освобожден. Заработано: 5
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 3
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 3 освобожден. Заработано: 5
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 5
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 5 освобожден. Заработано: 5
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 2
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 1 освобожден. Заработано: 5
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 1 освобожден. Заработано: 5
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:09:49 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 10 за минуту
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 3
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 3 освобожден. Заработано: 5
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 3
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 3 освобожден. Заработано: 5
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 5
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 5 освобожден. Заработано: 5
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 2
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 1 освобожден. Заработано: 5
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 1 освобожден. Заработано: 5
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:26:04 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 10 за минуту
+2025-12-10 20:27:23 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:27:23 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:27:23 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 3
+2025-12-10 20:27:23 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 3 освобожден. Заработано: 5
+2025-12-10 20:27:23 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 3
+2025-12-10 20:27:23 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 3 освобожден. Заработано: 5
+2025-12-10 20:27:23 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:27:23 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:27:23 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 20:27:23 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:27:23 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:27:23 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 20:27:23 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:27:23 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:27:23 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 5
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 5 освобожден. Заработано: 5
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 2
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 1 освобожден. Заработано: 5
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 1 освобожден. Заработано: 5
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 20:27:24 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 10 за минуту
+2025-12-10 21:10:24 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 21:10:24 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 21:10:39 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 21:10:39 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 21:10:39 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 21:11:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 21:11:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 21:11:00 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 21:16:43 [main] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 21:16:43 [main] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 21:16:43 [main] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 21:16:43 [main] INFO  org.example.anticafe.service.AntiCafeService - Столик 1 освобожден. Заработано: 5
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 3
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 3 освобожден. Заработано: 5
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 3
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 3 освобожден. Заработано: 5
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 5
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 5 освобожден. Заработано: 5
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 2
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 1 освобожден. Заработано: 5
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Гости посажены за столик 1
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Столик 1 освобожден. Заработано: 5
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Антикафе инициализировано с 10 столиками
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 5 за минуту
+2025-12-10 21:43:16 [Test worker] INFO  org.example.anticafe.service.AntiCafeService - Цена установлена: 10 за минуту
