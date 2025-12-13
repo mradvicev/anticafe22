@@ -14,7 +14,6 @@ import java.util.stream.Collectors;
  */
 public class AntiCafeService {
     private static final Logger logger = LogManager.getLogger(AntiCafeService.class);
-
     private final List<TableSession> tables = new ArrayList<>();
     private long pricePerMinute = 5;
 
